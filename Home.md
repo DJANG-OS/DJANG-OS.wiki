@@ -39,11 +39,11 @@
 * Introducción
 * Mockups
 
-#Arquitectura de Software:
+# Arquitectura de Software:
 * Introducción
 * Arquitectura General
 
-#Scrum:
+# Scrum:
 * Sprint 1 
    * Tareas Completadas
    * Tareas Arrastradas
