@@ -13,3 +13,37 @@
 > Joel Jarro
 
 > Juan Rodrigo Tordoya Taquichiri
+
+# Descripción del proyecto:
+
+* Documentación del proyecto
+* Introducción
+* Descripción del cliente (Gobierno Autónomo Municipal de Santa Cruz de La Sierra)
+     * Misión
+     * Vision
+     * Objetivos Institucionales
+* Objetivo del proyecto
+* Software uso manejo control y administración de información en el Zoológico Municipal para el registro de animales; version multiusuario; tipo de licencia full
+* Requerimientos Generales
+  * Framework
+     * Back-end
+     * Front-end
+     * API
+     * Servicios Rest
+* Usuarios
+# Casos de Uso:
+* Introducción
+* Casos de Uso
+
+# Mockups:
+* Introducción
+* Mockups
+
+#Arquitectura de Software:
+* Introducción
+* Arquitectura General
+
+#Scrum:
+* Sprint 1 
+   * Tareas Completadas
+   * Tareas Arrastradas
