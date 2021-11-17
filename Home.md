@@ -1,6 +1,6 @@
 # Bienvenidos a la wiki de Cmen-OS
 
-![](https://www.upb.edu/webdev/sites/default/files/styles/imagen_1000_x_800/public/UPB-01.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXQjYO99SqhefP383U9ooXgDeZPxkBDKThGA&usqp=CAU)
 
 > Estudiantes:
 
