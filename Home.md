@@ -1,6 +1,6 @@
 # Bienvenidos a la wiki de Cmen-OS
 
-![](https://upload.wikimedia.org/wikipedia/commons/c/cb/Logo_upb.jpg)
+![](https://www.upb.edu/webdev/sites/default/files/styles/imagen_1000_x_800/public/UPB-01.jpg)
 
 > Estudiantes:
 
